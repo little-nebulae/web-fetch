@@ -195,8 +195,8 @@ importers:
         specifier: 0.5.0
         version: 0.5.0(@little-nebulae/utility-types@0.5.0(type-fest@6.0.3))(type-fest@6.0.3)
       '@little-nebulae/json':
-        specifier: 0.7.0
-        version: 0.7.0(@little-nebulae/error@1.5.0(type-fest@6.0.3))(@little-nebulae/result@1.6.1(@little-nebulae/error@1.5.0(type-fest@6.0.3))(type-fest@6.0.3))(type-fest@6.0.3)
+        specifier: 0.8.0
+        version: 0.8.0(@little-nebulae/error@1.5.0(type-fest@6.0.3))(@little-nebulae/result@1.6.1(@little-nebulae/error@1.5.0(type-fest@6.0.3))(type-fest@6.0.3))(type-fest@6.0.3)
       '@little-nebulae/result':
         specifier: 1.6.1
         version: 1.6.1(@little-nebulae/error@1.5.0(type-fest@6.0.3))(type-fest@6.0.3)
@@ -270,8 +270,8 @@ packages:
       '@little-nebulae/utility-types': '0'
       type-fest: ^6.0.0
 
-  '@little-nebulae/json@0.7.0':
-    resolution: {integrity: sha512-yxPvxzDx2sT4R4Sjuf5OOTwnhosnGEhn//3TNO8WyoYuTUzXHXSPDI2Jc2gsSyi3LMWbEloQqb/QalofhLXkiA==}
+  '@little-nebulae/json@0.8.0':
+    resolution: {integrity: sha512-NdewrmNsSQLnur9lwF8CJYvlHN3MU/TnmbGNAmcsnPtyp/C+sDvvWQm7ppZNCc/zaIRSRrnSLsc3YVrsGBGH2A==}
     peerDependencies:
       '@little-nebulae/error': ^1.0.0
       '@little-nebulae/result': ^1.0.0
@@ -1479,7 +1479,7 @@ snapshots:
       '@little-nebulae/utility-types': 0.5.0(type-fest@6.0.3)
       type-fest: 6.0.3
 
-  '@little-nebulae/json@0.7.0(@little-nebulae/error@1.5.0(type-fest@6.0.3))(@little-nebulae/result@1.6.1(@little-nebulae/error@1.5.0(type-fest@6.0.3))(type-fest@6.0.3))(type-fest@6.0.3)':
+  '@little-nebulae/json@0.8.0(@little-nebulae/error@1.5.0(type-fest@6.0.3))(@little-nebulae/result@1.6.1(@little-nebulae/error@1.5.0(type-fest@6.0.3))(type-fest@6.0.3))(type-fest@6.0.3)':
     dependencies:
       '@little-nebulae/error': 1.5.0(type-fest@6.0.3)
       '@little-nebulae/result': 1.6.1(@little-nebulae/error@1.5.0(type-fest@6.0.3))(type-fest@6.0.3)
